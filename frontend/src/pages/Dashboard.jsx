@@ -532,7 +532,7 @@ const Dashboard = () => {
                     ) : (
                       <>
                         <Copy size={16} />
-                        Copier lien
+                        Copier 
                       </>
                     )}
                   </button>
